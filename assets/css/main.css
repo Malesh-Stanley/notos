@@ -85,7 +85,7 @@ h6 {
 
 /* PHP Email Form Messages
 ------------------------------*/
-/* .php-email-form .error-message {
+.php-email-form .error-message {
   display: none;
   background: #df1529;
   color: #ffffff;
@@ -123,7 +123,7 @@ h6 {
   border: 3px solid var(--accent-color);
   border-top-color: var(--surface-color);
   animation: php-email-form-loading 1s linear infinite;
-} */
+}
 
 @keyframes php-email-form-loading {
   0% {
@@ -351,6 +351,10 @@ h6 {
 /*--------------------------------------------------------------
 # Navigation Menu
 --------------------------------------------------------------*/
+.mobile-nav-toggle {
+  display: none;
+}
+
 /* Navmenu - Desktop */
 @media (min-width: 1200px) {
   .navmenu {
@@ -460,6 +464,7 @@ h6 {
 /* Navmenu - Mobile */
 @media (max-width: 1199px) {
   .mobile-nav-toggle {
+    display: inline-block;
     color: var(--nav-color);
     font-size: 28px;
     line-height: 0;

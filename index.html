@@ -104,7 +104,7 @@
               </li>
               <!-- <li><a href="#chefs">Teams</a></li> -->
               <li><a href="#gallery">Gallery</a></li>
-              <li><a href="#">Art Centre</a></li>
+              <li><a href="art_center.html">Art Centre</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
             <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
@@ -1234,6 +1234,8 @@
                       name="name"
                       class="form-control"
                       placeholder="Your Name"
+                      maxlength="100"
+                      autocomplete="name"
                       required=""
                     />
                   </div>
@@ -1244,6 +1246,8 @@
                       class="form-control"
                       name="email"
                       placeholder="Your Email"
+                      maxlength="254"
+                      autocomplete="email"
                       required=""
                     />
                   </div>
@@ -1254,6 +1258,7 @@
                       class="form-control"
                       name="subject"
                       placeholder="Subject"
+                      maxlength="150"
                       required=""
                     />
                   </div>
@@ -1264,14 +1269,28 @@
                       name="message"
                       rows="6"
                       placeholder="Message"
+                      maxlength="5000"
                       required=""
                     ></textarea>
                   </div>
 
+                  <div class="visually-hidden" aria-hidden="true">
+                    <label for="contact-website">Leave this field empty</label>
+                    <input
+                      type="text"
+                      name="website_url"
+                      id="contact-website"
+                      tabindex="-1"
+                      autocomplete="off"
+                    />
+                  </div>
+
                   <div class="col-md-12 text-center">
-                    <!-- <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div> -->
+                    <div class="loading" role="status">Sending...</div>
+                    <div class="error-message" role="alert"></div>
+                    <div class="sent-message" role="status">
+                      Your message has been sent. Thank you!
+                    </div>
 
                     <button type="submit">Send Message</button>
                   </div>
